@@ -1,0 +1,29 @@
+scale,common_name,scale_type,ratio_or_mm_value,person_1_75m_height_mm,person_1_68m_height_mm,notes,source,source_url
+1:6,,ratio,6,291.7,280.0,Dollhouse / large display models,Definition of a ratio scale; person heights computed as height / ratio,https://withcalculator.com/3d-printing/miniature-scale-calculator/
+1:12,,ratio,12,145.8,140.0,Dollhouse; large figures,Definition of a ratio scale; person heights computed as height / ratio,https://withcalculator.com/3d-printing/miniature-scale-calculator/
+1:24,75 mm,ratio,24,72.9,70.0,75 mm display figures; cars and aircraft,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+1:32,54 mm,ratio,32,54.7,52.5,Traditional toy soldier / Gauge 1 figures,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+1:35,,ratio,35,50.0,48.0,Military vehicle and figure kits,Definition of a ratio scale; person heights computed as height / ratio,https://withcalculator.com/3d-printing/miniature-scale-calculator/
+1:48,O,ratio,48,36.5,35.0,O scale model railway (NMRA 1:48); quarter scale,NMRA Standard S-1.2 Standards for Scale Models (archived copy),https://web.archive.org/web/20081112095123/http:/www.nmra.org/standards/sandrp/S-1_2StandardScale.html
+1:56,,ratio,56,31.2,30.0,Often quoted for 28 mm wargaming; a 1.75 m person is 31.25 mm tall at 1:56,Definition of a ratio scale; person heights computed as height / ratio,https://withcalculator.com/3d-printing/miniature-scale-calculator/
+1:60,,ratio,60,29.2,28.0,A 1.68 m person is 28.0 mm tall at 1:60,Definition of a ratio scale; person heights computed as height / ratio,https://withcalculator.com/3d-printing/miniature-scale-calculator/
+1:64,S,ratio,64,27.3,26.2,S scale model railway (NMRA 1:64),NMRA Standard S-1.2 Standards for Scale Models (archived copy),https://web.archive.org/web/20081112095123/http:/www.nmra.org/standards/sandrp/S-1_2StandardScale.html
+1:72,,ratio,72,24.3,23.3,Plastic model kits and 20-25 mm figures,Definition of a ratio scale; person heights computed as height / ratio,https://withcalculator.com/3d-printing/miniature-scale-calculator/
+1:76,OO,ratio,76.2,23.0,22.0,OO / 4 mm British model railway; often sold as 1:76,NMRA Standard S-1.2 Standards for Scale Models (archived copy),https://web.archive.org/web/20081112095123/http:/www.nmra.org/standards/sandrp/S-1_2StandardScale.html
+1:87,HO,ratio,87.1,20.1,19.3,HO scale model railway (NMRA 1:87.1); often rounded to 1:87,NMRA Standard S-1.2 Standards for Scale Models (archived copy),https://web.archive.org/web/20081112095123/http:/www.nmra.org/standards/sandrp/S-1_2StandardScale.html
+1:120,TT,ratio,120,14.6,14.0,TT scale model railway (NMRA 1:120); 15 mm wargaming,NMRA Standard S-1.2 Standards for Scale Models (archived copy),https://web.archive.org/web/20081112095123/http:/www.nmra.org/standards/sandrp/S-1_2StandardScale.html
+1:144,,ratio,144,12.2,11.7,Gunpla and small aircraft kits,Definition of a ratio scale; person heights computed as height / ratio,https://withcalculator.com/3d-printing/miniature-scale-calculator/
+1:160,N,ratio,160,10.9,10.5,N scale model railway (NMRA 1:160); 10 mm wargaming,NMRA Standard S-1.2 Standards for Scale Models (archived copy),https://web.archive.org/web/20081112095123/http:/www.nmra.org/standards/sandrp/S-1_2StandardScale.html
+1:200,,ratio,200,8.8,8.4,Architectural models; aircraft,Definition of a ratio scale; person heights computed as height / ratio,https://withcalculator.com/3d-printing/miniature-scale-calculator/
+1:220,Z,ratio,220,8.0,7.6,Z scale model railway (NMRA 1:220),NMRA Standard S-1.2 Standards for Scale Models (archived copy),https://web.archive.org/web/20081112095123/http:/www.nmra.org/standards/sandrp/S-1_2StandardScale.html
+6 mm,,mm,6,,,Micro armour; about 1:285 to 1:300,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+10 mm,,mm,10,,,About 1:160 to 1:182,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+15 mm,,mm,15,,,About 1:100 to 1:120,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+20 mm,,mm,20,,,About 1:72 to 1:90,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+25 mm,,mm,25,,,About 1:69 to 1:72,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+28 mm,,mm,28,,,Wikipedia lists about 1:62 to 1:64; the equivalent ratio depends on whether height is measured to the eyes or the top of the head,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+32 mm,,mm,32,,,About 1:54; common modern wargaming size,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+35 mm,,mm,35,,,About 1:48 to 1:52,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+40 mm,,mm,40,,,About 1:43 to 1:45,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+54 mm,,mm,54,,,About 1:32 to 1:35; toy soldier scale,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
+75 mm,,mm,75,,,1:24,Wikipedia: Miniature model (gaming) - Scales (Figure scale redirects here),https://en.wikipedia.org/wiki/Figure_scale
