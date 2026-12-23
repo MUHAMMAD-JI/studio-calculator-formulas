@@ -1,0 +1,9 @@
+material,form,density_g_cm3,density_note,source,source_url
+PLA,filament,1.24,,Bambu Lab PLA Basic technical data sheet (ISO 1183); Polymaker lists PolyLite PLA at 1.17,https://cdn.shopify.com/s/files/1/0380/5149/files/Bambu_PLA_Basic_Technical_Data_Sheet.pdf
+PETG,filament,1.25,,Polymaker PolyLite PETG technical data sheet (ISO 1183),https://polymaker.com/wp-content/uploads/TDS_Polymaker_PolyLite-PETG_V6.0_2026-06-09_EN.pdf
+ABS,filament,1.04,,Polymaker technical data at a glance (PolyLite ABS),https://wiki.polymaker.com/polymaker-products/polymaker-filaments/technical-data-at-a-glance
+ASA,filament,1.13,,Polymaker PolyLite ASA technical data sheet (ISO 1183),https://polymaker.com/wp-content/uploads/lana-downloads/PolyLite_ASA_TDS_V5.3.pdf
+TPU 95A,filament,1.20,,Bambu Lab TPU 95A technical data sheet (ISO 1183); Polymaker gives 1.20 to 1.24 for PolyFlex TPU95,https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_TPU_95A_Technical_Data_Sheet.pdf
+Nylon (PA),filament,1.12,,Polymaker technical data at a glance (PolyMide CoPA),https://wiki.polymaker.com/polymaker-products/polymaker-filaments/technical-data-at-a-glance
+PC,filament,1.19,,Polymaker technical data at a glance (PolyLite PC),https://wiki.polymaker.com/polymaker-products/polymaker-filaments/technical-data-at-a-glance
+Standard resin,liquid resin (MSLA/SLA),,1.05-1.25 (range stated by manufacturer),Elegoo Standard resin technical data sheet,https://www.123-3d.ie/pdf/Elegoo_Standaard_Resin_TDS_EN.pdf
