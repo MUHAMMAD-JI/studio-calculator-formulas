@@ -1,0 +1,14 @@
+{
+  "name": "studio-calculator-formulas",
+  "version": "1.0.0",
+  "description": "Open-source pottery/ceramics & 3D printing calculation formulas, reference tables, and printable clay shrinkage test card — companion code to withcalculator.com",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://withcalculator.com",
+  "scripts": {
+    "test": "node --test test/pottery.test.js test/3d-printing.test.js && cd python && python3 test_studio_formulas.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

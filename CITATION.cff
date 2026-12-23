@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Studio Calculator Formulas: pottery/ceramics and 3D printing calculation formulas"
+abstract: "Open-source pottery/ceramics and 3D printing calculation formulas, reference tables, and a printable clay shrinkage test card. Companion code to withcalculator.com."
+type: software
+authors:
+  - family-names: "Iqbal"
+    given-names: "Muhammad Javed"
+version: 1.0.0
+date-released: "2026-12-22"
+license: MIT
+url: "https://withcalculator.com"
+keywords:
+  - pottery
+  - ceramics
+  - clay shrinkage
+  - glaze
+  - 3d printing
+  - filament
+  - calculators
+  - makerspace
